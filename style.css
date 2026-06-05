@@ -1,0 +1,61 @@
+
+html{
+    background-color: rgb(231, 228, 228);
+}
+.fmain{
+    border: 10px solid purple;
+    border-radius: 20px;
+    margin: 40px;
+}
+
+.fmain p, h1 {
+    text-align: center;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    
+
+  
+}
+
+.secondmain{
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid whitesmoke;
+    border-radius: 15px;
+    margin: 15px;
+    padding-top: 15px;
+
+}
+.divcon{
+    background-color: rgb(176, 175, 175);
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+}
+.secondmain button{
+
+    background-color: blue;
+    width: 250px;
+    height: 30px;
+    border-radius: 10px;
+    color: white;
+}
+#b{
+    background-color: yellow;
+    width: 80px;
+    height: 25px;
+    position: absolute;
+    border-radius: 10px;
+    color: black;
+
+    left: 47%;
+    top: 29px;
+}
